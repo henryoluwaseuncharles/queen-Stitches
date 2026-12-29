@@ -8,6 +8,7 @@ A colourful, multi-page web app for **Quen Stitches / Queen Stitches**, a fashio
 
 - **Logo:** `public/images/logo.png` (from `tp logo.png`), displayed in the header and footer instead of a text wordmark.
 - **Site icon / favicon:** `public/images/icon.png` (512×512 dark charcoal square with the gold QS monogram, from the supplied icon image), linked as the browser tab icon in `index.html`.
+- **Shared-link preview:** `public/images/og-image.png` (1200×630 card featuring the logo and a short write-up), wired up with Open Graph / Twitter card tags in `index.html` so a rich preview appears when the site URL is sent.
 
 ## Pages (each menu section is its own page)
 
