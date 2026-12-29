@@ -24,6 +24,11 @@ A colourful, multi-page web app for **Quen Stitches / Queen Stitches**, a fashio
 | Track Order | `/track` | Look up by order reference + phone, and accept quotes |
 | Admin | `/admin` | Demo dashboard for orders, quotes, status updates, enquiries, settings |
 
+## Navigation & buttons
+
+- **All-sections menu box:** the `All sections` button in the header opens a dropdown listing every section with a short description (Home, Services, Portfolio, Reviews, About, Contact, Track Order, Place an Order). The same section menu appears on the Home page so visitors immediately see what the website offers.
+- **Buttons:** pill-shaped, gradient-plum/berry primary buttons with an arrow and light sweep on hover; outlined cream buttons; gold gradient buttons; and a light cream/gold treatment on the CTA band.
+
 ## Services listed
 
 Children's fashion design, Clothing restyling, Custom clothing design, Custom wedding dress design, Delivery, Men's fashion design, Pageant wear design, Pattern making, Suit design, Tailoring, Wedding dress design, Women's fashion design.

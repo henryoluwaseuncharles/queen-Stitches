@@ -28,6 +28,18 @@ export const IMAGES = {
   ],
 };
 
+// Every section of the website, used by the header menu box and the home page.
+export const SECTIONS = [
+  { title: 'Home', path: '/', desc: 'Welcome to Quen Stitches', icon: '✦', tone: 'plum', image: '/images/unnamed-3.webp' },
+  { title: 'Services', path: '/services', desc: '12 bespoke design & tailoring services', icon: '✂', tone: 'berry', image: '/images/pic.webp' },
+  { title: 'Portfolio', path: '/portfolio', desc: 'Real creations from the studio', icon: '◈', tone: 'gold', image: '/images/unnamed.webp' },
+  { title: 'Reviews', path: '/reviews', desc: 'Customer words & owner reply', icon: '★', tone: 'teal', image: '/images/unnamed-2.webp' },
+  { title: 'About', path: '/about', desc: 'Our story & what we value', icon: '♡', tone: 'plum', image: '/images/unnamed-1.webp' },
+  { title: 'Contact', path: '/contact', desc: 'Reach us & send an enquiry', icon: '✉', tone: 'gold' },
+  { title: 'Track Order', path: '/track', desc: 'Check status & accept your quote', icon: '⌕', tone: 'teal' },
+  { title: 'Place an Order', path: '/order', desc: 'Start your custom request', icon: '＋', tone: 'berry' },
+];
+
 export const SERVICES = [
   {
     id: 'childrens-fashion-design',

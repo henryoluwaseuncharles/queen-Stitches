@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { IMAGES } from '../data/siteData';
+import SectionTiles from '../components/SectionTiles';
 
 export default function Home() {
   return (
@@ -13,8 +14,8 @@ export default function Home() {
               Quen Stitches designs and tailors custom pieces for every moment — with precision cutting, careful fitting and premium finishing.
             </p>
             <div className="btn-row hero-actions">
-              <Link to="/order" className="btn btn-primary">Place an order</Link>
-              <Link to="/services" className="btn btn-outline">Explore services</Link>
+              <a href="#explore-sections" className="btn btn-primary">Explore all sections</a>
+              <Link to="/order" className="btn btn-outline">Place an order</Link>
             </div>
             <div className="hero-trust" aria-label="Highlights">
               <span>Custom made to measure</span>
@@ -32,51 +33,14 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section section-alt">
+      <section id="explore-sections" className="section section-alt">
         <div className="container">
           <div className="section-heading centered">
-            <p className="eyebrow">Explore the studio</p>
-            <h2>Every section, its own page.</h2>
-            <p>Choose where you’d like to go — our services, recent creations, client reviews, or the story behind Quen Stitches.</p>
+            <p className="eyebrow">The site menu</p>
+            <h2>Everything we offer, at a glance.</h2>
+            <p>Every section has its own dedicated page. Choose a tile below to go straight there — or open “All sections” from the menu at any time.</p>
           </div>
-
-          <div className="explore-grid">
-            <Link to="/services" className="explore-card">
-              <img src={IMAGES.gallery[1]} alt="Quen Stitches tailoring" loading="lazy" decoding="async" />
-              <div className="explore-card-content">
-                <p className="eyebrow">12 services</p>
-                <h3>Services</h3>
-                <p>From wedding dress design and suits to tailoring, pattern making and delivery.</p>
-                <span className="text-link">View all services</span>
-              </div>
-            </Link>
-
-            <Link to="/portfolio" className="explore-card">
-              <img src={IMAGES.gallery[2]} alt="A Quen Stitches creation" loading="lazy" decoding="async" />
-              <div className="explore-card-content">
-                <p className="eyebrow">Our work</p>
-                <h3>Portfolio</h3>
-                <p>Real pieces made by Quen Stitches. Request a style in your own fabric and fit.</p>
-                <span className="text-link">View portfolio</span>
-              </div>
-            </Link>
-
-            <Link to="/reviews" className="explore-card">
-              <img src={IMAGES.gallery[4]} alt="Quen Stitches finished outfit" loading="lazy" decoding="async" />
-              <div className="explore-card-content">
-                <p className="eyebrow">Client words</p>
-                <h3>Reviews</h3>
-                <p>What our customers say about our fit, finishing and delivery.</p>
-                <span className="text-link">Read reviews</span>
-              </div>
-            </Link>
-          </div>
-
-          <div className="btn-row" style={{ justifyContent: 'center', marginTop: 40 }}>
-            <Link to="/about" className="btn btn-outline">About the studio</Link>
-            <Link to="/contact" className="btn btn-outline">Contact us</Link>
-            <Link to="/track" className="btn btn-outline">Track an order</Link>
-          </div>
+          <SectionTiles showImages />
         </div>
       </section>
 
