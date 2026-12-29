@@ -10,7 +10,6 @@ export default function PortfolioDetail() {
     return (
       <div className="page-hero">
         <div className="container">
-          <p className="breadcrumb"><Link to="/">Home</Link> <span className="sep">/</span> <Link to="/portfolio">Portfolio</Link></p>
           <h1>Look not found</h1>
           <p>The piece you’re looking for may have been moved or removed.</p>
           <div style={{ marginTop: 24 }}><Link to="/portfolio" className="btn btn-primary">Back to portfolio</Link></div>
@@ -25,11 +24,6 @@ export default function PortfolioDetail() {
     <>
       <div className="page-hero">
         <div className="container">
-          <p className="breadcrumb">
-            <Link to="/">Home</Link> <span className="sep">/</span>
-            <Link to="/portfolio">Portfolio</Link> <span className="sep">/</span>
-            <span>{design.name}</span>
-          </p>
           <p className="eyebrow">{design.category}</p>
           <h1>{design.name}</h1>
         </div>

@@ -156,7 +156,6 @@ export default function Order() {
       <>
         <div className="page-hero">
           <div className="container">
-            <p className="breadcrumb"><Link to="/">Home</Link> <span className="sep">/</span> <span>Order request</span></p>
             <p className="eyebrow">Request received</p>
             <h1>Thank you, {submittedOrder.customer.name.split(' ')[0]}.</h1>
             <p>Your request has been received. We’ll review it and get back to you with the next steps.</p>
@@ -199,7 +198,6 @@ export default function Order() {
     <>
       <div className="page-hero">
         <div className="container">
-          <p className="breadcrumb"><Link to="/">Home</Link> <span className="sep">/</span> <span>Place an order</span></p>
           <p className="eyebrow">Order request</p>
           <h1>Place an order.</h1>
           <p>Tell us what you’d like made. We’ll review your request, confirm the details, and send you a quote before anything is final.</p>

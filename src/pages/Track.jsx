@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router-dom';
 import { getOrderByRef, acceptQuote } from '../lib/store';
 import { formatDate, formatDateTime, statusClass, STATUS_NOTES, formatNaira, whatsappLink, BUSINESS } from '../data/siteData';
 
@@ -71,7 +71,6 @@ export default function Track() {
     <>
       <div className="page-hero">
         <div className="container">
-          <p className="breadcrumb"><Link to="/">Home</Link> <span className="sep">/</span> <span>Track order</span></p>
           <p className="eyebrow">Order tracking</p>
           <h1>Track your order.</h1>
           <p>Enter your order reference and the phone number you used when placing the request.</p>

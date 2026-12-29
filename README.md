@@ -28,6 +28,7 @@ A colourful, multi-page web app for **Quen Stitches / Queen Stitches**, a fashio
 
 - **Header:** the logo on the left, then `Home`, `Services`, `Portfolio`, `Track Order` inline in a straight line with the `Place an Order` button on the right. No menu icon or dropdown.
 - **Buttons:** pill-shaped, gradient-plum/berry primary buttons with an arrow and light sweep on hover; frosted-glass outline buttons; gold gradient buttons; and a light cream/gold treatment on the CTA band.
+- **Spacing:** page headers sit close to the sticky header on every page except Home (no `Home / Section` breadcrumbs, compact top padding).
 - **Footer:** the centered `Orders` column sits beside `Studio` on the same row at every screen size; the bottom bar is centered.
 - **Look & feel:** dark plum glassy display applied across every section — deep plum/berry ambient background, frosted-glass header, cards, forms, badges, tables and footer, plus a glassy hero copy panel.
 

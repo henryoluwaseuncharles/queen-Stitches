@@ -12,7 +12,6 @@ export default function Portfolio() {
     <>
       <div className="page-hero">
         <div className="container">
-          <p className="breadcrumb"><Link to="/">Home</Link> <span className="sep">/</span> <span>Portfolio</span></p>
           <p className="eyebrow">Our work</p>
           <h1>The portfolio.</h1>
           <p>Real creations from Quen Stitches. Love a look? Open it and request a similar piece made in your own fabric, colours and measurements.</p>

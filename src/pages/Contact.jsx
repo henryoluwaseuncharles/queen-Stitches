@@ -43,7 +43,6 @@ export default function Contact() {
     <>
       <div className="page-hero">
         <div className="container">
-          <p className="breadcrumb"><Link to="/">Home</Link> <span className="sep">/</span> <span>Contact</span></p>
           <p className="eyebrow">Contact</p>
           <h1>Let’s talk.</h1>
           <p>Have a question, an idea, or an occasion coming up? Send a message and we’ll get back to you.</p>

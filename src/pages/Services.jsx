@@ -12,7 +12,6 @@ export default function Services() {
     <>
       <div className="page-hero">
         <div className="container">
-          <p className="breadcrumb"><Link to="/">Home</Link> <span className="sep">/</span> <span>Services</span></p>
           <p className="eyebrow">Queen Stitches · Fashion Designer</p>
           <h1>Our services.</h1>
           <p>Twelve thoughtful services covering design, tailoring, finishing and delivery. Every piece is made with precision and premium finishing.</p>

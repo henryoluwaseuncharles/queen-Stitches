@@ -6,7 +6,6 @@ export default function Reviews() {
     <>
       <div className="page-hero">
         <div className="container">
-          <p className="breadcrumb"><Link to="/">Home</Link> <span className="sep">/</span> <span>Reviews</span></p>
           <p className="eyebrow">Customer reviews</p>
           <h1>Worn and loved.</h1>
           <p>Real words from the people who trusted Queen Stitches with their outfits. Premium finishing is our major priority.</p>

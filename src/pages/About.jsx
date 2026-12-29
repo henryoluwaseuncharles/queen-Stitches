@@ -6,7 +6,6 @@ export default function About() {
     <>
       <div className="page-hero">
         <div className="container">
-          <p className="breadcrumb"><Link to="/">Home</Link> <span className="sep">/</span> <span>About</span></p>
           <p className="eyebrow">About the studio</p>
           <h1>Premium finishing in every stitch.</h1>
           <p>Queen Stitches / Quen Stitches is a fashion design and tailoring studio built on reliability, precision and a genuine care for delivering perfection.</p>
