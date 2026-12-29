@@ -28,7 +28,8 @@ A colourful, multi-page web app for **Quen Stitches / Queen Stitches**, a fashio
 
 - **Header:** the logo on the left, then `Services`, `Portfolio`, `Contact`, `Track Order` inline in a straight line with the `Place an Order` button on the right. No menu icon or dropdown.
 - **Buttons:** pill-shaped, gradient-plum/berry primary buttons with an arrow and light sweep on hover; outlined cream buttons; gold gradient buttons; and a light cream/gold treatment on the CTA band.
-- **Footer:** the `Orders` column and bottom bar are centered.
+- **Footer:** the centered `Orders` column sits beside `Studio` on the same row at every screen size; the bottom bar is centered.
+- **Look & feel:** a slightly darkened blush background with frosted-glass cards and header, and a deep plum glassy hero display with a frosted-glass copy panel.
 
 ## Services listed
 
@@ -69,7 +70,7 @@ npm run build
 npm run preview
 ```
 
-> Note: on this Windows machine with Node 24, `npm install` hit an esbuild postinstall error; `npm install --ignore-scripts` worked and produced a clean `vite build`. On a normal machine, plain `npm install` is fine.
+> Dependencies are installed with `npm install` (Node 24 / npm 11 skips the esbuild postinstall script by default with an `allow-scripts` notice; `npm run build` still works cleanly).
 
 ## Demo admin access
 

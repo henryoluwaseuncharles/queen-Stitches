@@ -35,7 +35,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div className="footer-col">
+          <div className="footer-col footer-contact-col">
             <h4>Get in touch</h4>
             <ul className="footer-contact">
               <li><a href={`tel:${BUSINESS.phone}`}>{BUSINESS.phoneDisplay}</a></li>
