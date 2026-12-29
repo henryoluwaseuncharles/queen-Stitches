@@ -11,9 +11,9 @@ export default function Header() {
         </Link>
 
         <nav className="main-nav" aria-label="Primary">
+          <NavLink to="/" end className={navClass}>Home</NavLink>
           <NavLink to="/services" className={navClass}>Services</NavLink>
           <NavLink to="/portfolio" className={navClass}>Portfolio</NavLink>
-          <NavLink to="/contact" className={navClass}>Contact</NavLink>
           <NavLink to="/track" className={navClass}>Track Order</NavLink>
         </nav>
 
