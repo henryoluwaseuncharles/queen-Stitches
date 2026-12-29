@@ -25,7 +25,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div className="footer-col">
+          <div className="footer-col orders-col">
             <h4>Orders</h4>
             <ul>
               <li><Link to="/order">Place an order</Link></li>

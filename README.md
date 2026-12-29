@@ -13,7 +13,7 @@ A colourful, multi-page web app for **Quen Stitches / Queen Stitches**, a fashio
 
 | Page | Route | What's on it |
 | --- | --- | --- |
-| Home | `/` | Hero (using `unnamed (3).webp` as the first image), links to every section |
+| Home | `/` | Clean hero only (using `unnamed (3).webp` as the first image), no buttons or menu box |
 | Services | `/services` | All 12 services with category filters and direct request links |
 | Portfolio | `/portfolio` | Gallery of the studio's real photographs, with individual look pages |
 | Look detail | `/portfolio/:id` | Large photo and "Request a similar design" button |
@@ -26,8 +26,9 @@ A colourful, multi-page web app for **Quen Stitches / Queen Stitches**, a fashio
 
 ## Navigation & buttons
 
-- **All-sections menu box:** the `All sections` button in the header opens a dropdown listing every section with a short description (Home, Services, Portfolio, Reviews, About, Contact, Track Order, Place an Order). The same section menu appears on the Home page so visitors immediately see what the website offers.
+- **Header:** the logo on the left, then `Services`, `Portfolio`, `Contact`, `Track Order` inline in a straight line with the `Place an Order` button on the right. No menu icon or dropdown.
 - **Buttons:** pill-shaped, gradient-plum/berry primary buttons with an arrow and light sweep on hover; outlined cream buttons; gold gradient buttons; and a light cream/gold treatment on the CTA band.
+- **Footer:** the `Orders` column and bottom bar are centered.
 
 ## Services listed
 
